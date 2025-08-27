@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lápiz Virtual - Módulos</title>
+</head>
+<body>
+    <h1>Lápiz Virtual</h1>
+    <img src="{% url 'video_feed' %}" width="640" height="480"><br><br>
+
+    <h3>Modos:</h3>
+    <a href="{% url 'set_mode' 'draw' %}">Dibujo Libre</a> |
+    <a href="{% url 'set_mode' 'shape' %}">Reconocimiento de Figuras</a> |
+    <a href="{% url 'set_mode' 'ocr' %}">Escritura Virtual (OCR)</a><br><br>
+
+    <h3>Guardar/Exportar:</h3>
+    <a href="{% url 'save_canvas' %}">Guardar Imagen</a> |
+    <a href="{% url 'clear_canvas' %}">Limpiar Canvas</a> |
+    <a href="{% url 'get_text' %}">Detectar Texto</a>
+
+    <h3>Colores:</h3>
+    <a href="{% url 'set_color' 255 0 0 %}">Rojo</a> |
+    <a href="{% url 'set_color' 0 255 0 %}">Verde</a> |
+    <a href="{% url 'set_color' 0 0 255 %}">Azul</a> |
+    <a href="{% url 'set_color' 0 0 0 %}">Negro</a><br><br>
+
+    <h3>Grosor:</h3>
+    <a href="{% url 'set_thickness' 2 %}">2 px</a> |
+    <a href="{% url 'set_thickness' 5 %}">5 px</a> |
+    <a href="{% url 'set_thickness' 10 %}">10 px</a>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lápiz Virtual - Módulos</title>
+</head>
+<body>
+    <h1>Lápiz Virtual</h1>
+    <img src="{% url 'video_feed' %}" width="640" height="480"><br><br>
+
+    <h3>Modos:</h3>
+    <a href="{% url 'set_mode' 'draw' %}">Dibujo Libre</a> |
+    <a href="{% url 'set_mode' 'shape' %}">Reconocimiento de Figuras</a> |
+    <a href="{% url 'set_mode' 'ocr' %}">Escritura Virtual (OCR)</a><br><br>
+
+    <h3>Guardar/Exportar:</h3>
+    <a href="{% url 'save_canvas' %}">Guardar Imagen</a> |
+    <a href="{% url 'clear_canvas' %}">Limpiar Canvas</a> |
+    <a href="{% url 'get_text' %}">Detectar Texto</a><br><br>
+    <h3>Colores:</h3>
+    <a href="{% url 'set_color' 255 0 0 %}">Rojo</a> |
+    <a href="{% url 'set_color' 0 255 0 %}">Verde</a> |
+    <a href="{% url 'set_color' 0 0 255 %}">Azul</a> |
+    <a href="{% url 'set_color' 0 0 0 %}">Negro</a><br><br>
+
+    <h3>Grosor:</h3>
+    <a href="{% url 'set_thickness' 2 %}">2 px</a> |
+    <a href="{% url 'set_thickness' 5 %}">5 px</a> |
+    <a href="{% url 'set_thickness' 10 %}">10 px</a>
+</body>
+</html>
